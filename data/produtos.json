@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1777379903002,
+    "nome": "Teclado Mecânico RGB",
+    "preco": 250,
+    "categoriaId": 1
+  },
+  {
+    "id": 1777379964844,
+    "nome": "mouse gamer",
+    "preco": 250,
+    "categoriaId": 1
+  }
+]
